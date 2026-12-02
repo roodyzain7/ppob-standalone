@@ -1,0 +1,1 @@
+{"admin_chat_id":0,"auto_verify":true,"bot_token":"","digiflazz":{"api_key":"","dev_key":"","enabled":false,"markup_min":500,"markup_percent":5,"username":""},"log_chat_id":null,"manual_payments":[],"qr_path":"/opt/ppob-bot/qr-dana.jpg","qr_shopeepay_path":"/opt/ppob-bot/qr-shopeepay.png","topup_amounts":[10000,20000,50000,100000]}

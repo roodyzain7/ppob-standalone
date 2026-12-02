@@ -1,0 +1,15 @@
+[Unit]
+Description=Bot Telegram PPOB (DigiFlazz) v1.0.0
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/ppob-bot
+ExecStart=/usr/bin/python3 /opt/ppob-bot/bot.py /opt/ppob-bot/config.json
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
